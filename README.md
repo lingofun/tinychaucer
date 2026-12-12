@@ -40,8 +40,13 @@ GQA) and a Warmup-Stable-Decay learning-rate schedule.
 - The logged train loss is the mean since the last eval rather than one batch, the LR is recorded every step, and the
   run writes `train_log.json` and a loss/LR plot.
 
-What the guide predicts and what happened: the decay-phase drop is clearly there. Overfitting is not: with twice the
-guide's data, validation loss was still falling at epoch 5.
+What the guide predicts and what happened: the decay-phase drop is clearly there. Overfitting comes later than the
+guide says, because the corpus is twice as big: at 5 epochs validation loss was still falling. A 10-epoch run
+(`results/e10/`, same notebook with `EPOCHS=10`) shows the ceiling. Validation loss flattens near 3.85 from epoch 5,
+its lowest point is 3.812 at step 1900 (epoch 7), and it ends at 3.909. Train loss meanwhile falls to 2.32, dropping in
+steps at each epoch boundary as the model memorises the corpus. The published 5-epoch model (3.839) is kept.
+
+![10-epoch loss curve](results/e10/loss_curve.png)
 
 ## Run it
 
