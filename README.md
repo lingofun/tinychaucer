@@ -12,7 +12,13 @@ GQA) and a Warmup-Stable-Decay learning-rate schedule.
 
 ![loss curve](results/loss_curve.png)
 
-## Files
+**Path B** ([`path_b/`](path_b/README.md), guide [`docs/guide_path_b.md`](docs/guide_path_b.md)): Qwen2.5-1.5B turned
+into a Middle English *assistant* with QLoRA continued pretraining, SFT and DPO on one Colab L4, exported to GGUF.
+[zwfiles/tinychaucer-assistant-1.5b](https://huggingface.co/zwfiles/tinychaucer-assistant-1.5b),
+`ollama run zwfiles/tinychaucer-assistant`, data
+[zwfiles/middle-english-qa-synthetic](https://huggingface.co/datasets/zwfiles/middle-english-qa-synthetic).
+
+## Files (Path A)
 
 | path | what |
 |---|---|

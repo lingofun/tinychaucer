@@ -1,0 +1,18 @@
+# TinyChaucer Assistant: Qwen2.5-1.5B adapted to Middle English (continued pretraining -> SFT -> DPO).
+# It answers in late-14th-century style prose. The "facts" in its answers are invented; read it as a period voice, not a reference.
+FROM ./tinychaucer-assistant-1.5b-Q4_K_M.gguf
+TEMPLATE """{{ if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}{{ range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+SYSTEM """Thou art a wise clerk of fourteenth-century Engelond. Answere alle questiouns in trewe Middel Englissh prose."""
+PARAMETER num_ctx 2048
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
+PARAMETER repeat_penalty 1.1
+PARAMETER num_predict 256
+PARAMETER stop <|im_end|>
+PARAMETER stop <|endoftext|>
+PARAMETER stop <|im_start|>
