@@ -1,0 +1,8 @@
+ops/
+runs/
+shots/
+dist/
+data/
+__pycache__/
+*.gguf
+*.zip

@@ -1,0 +1,10 @@
+# TinyChaucer: a 12.6M-parameter base (not chat) model of Middle English. Give it the opening of a line or a recipe
+# and it continues; there is no chat template.
+FROM ./tinychaucer-15m-f16.gguf
+TEMPLATE {{ .Prompt }}
+PARAMETER num_ctx 512
+PARAMETER temperature 0.8
+PARAMETER top_p 0.92
+PARAMETER repeat_penalty 1.15
+PARAMETER num_predict 160
+PARAMETER stop <|endoftext|>

@@ -1,0 +1,32 @@
+
+[Whan that Aprille with his shoures soote] HF tokens=11
+  HF     : '\nWas cleped, that al the world was set,\nAnd of the fyr the water was\nOf the water,'
+  tinychaucer        tokens=11 DIFF: '\nWas cleped, that al the world was set,\nAnd of the fyr the water was\nOf gold, and'
+  tinychaucer:q8_0   tokens=11 DIFF: '\nWas cleped, that al the world was set,\nAnd of the fyr the water was\nOf gold, and'
+
+[And whan the knyght cam unto the castel,] HF tokens=9
+  HF     : '\nAnd seide, "I am a-bere,\nAnd a-boughte hym to be,\nAnd'
+  tinychaucer        tokens=9 SAME: '\nAnd seide, "I am a-bere,\nAnd a-boughte hym to be,\nAnd'
+  tinychaucer:q8_0   tokens=9 SAME: '\nAnd seide, "I am a-bere,\nAnd a-boughte hym to be,\nAnd'
+
+[Take pork and seeþ it wel, and] HF tokens=9
+  HF     : ' serue it forth.\n\nSAWDE  IN CONKS IN CONKS.\n\n'
+  tinychaucer        tokens=9 SAME: ' serue it forth.\n\nSAWDE  IN CONKS IN CONKS.\n\n'
+  tinychaucer:q8_0   tokens=9 SAME: ' serue it forth.\n\nSAWDE  IN CONKS IN CONKS.\n\n'
+
+[Þe kny3t ȝede to þe castel and toke his leue.] HF tokens=17
+  HF     : '\nÞe lorde of þe segge, & þe kny3t of þe grene,\n& þe scharde of þe'
+  tinychaucer        tokens=17 DIFF: '\nÞe lorde of þe grene chapel, & þe kny3t,\n& þe scharde of þe grene chapel'
+  tinychaucer:q8_0   tokens=17 SAME: '\nÞe lorde of þe segge, & þe kny3t of þe grene,\n& þe scharde of þe'
+
+[Sir Launcelot said] HF tokens=3
+  HF     : ', and then he rode unto Sir Launcelot, and there he\ncame to the court and told him how he was.'
+  tinychaucer        tokens=3 SAME: ', and then he rode unto Sir Launcelot, and there he\ncame to the court and told him how he was.'
+  tinychaucer:q8_0   tokens=3 SAME: ', and then he rode unto Sir Launcelot, and there he\ncame to the court and told him how he was.'
+
+[Hit is ful fair a man to bere him evene] HF tokens=10
+  HF     : ',\nAnd he is al redy to the hevene.\nAnd thus he seith, “I am a man,\n'
+  tinychaucer        tokens=10 SAME: ',\nAnd he is al redy to the hevene.\nAnd thus he seith, “I am a man,\n'
+  tinychaucer:q8_0   tokens=10 SAME: ',\nAnd he is al redy to the hevene.\nAnd thus he seith, “I am a man,\n'
+
+identical (token count + greedy text): {'tinychaucer': '4/6', 'tinychaucer:q8_0': '5/6'}
