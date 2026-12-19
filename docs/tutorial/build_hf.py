@@ -24,7 +24,8 @@ for i, block in enumerate(blocks, 1):
     text = text.replace(block, f'<img src="figures/diagram_{i}.png" alt="diagram {i}" width="{width}">', 1)
 
 LINKS = {
-    "([guide](../guide_path_b.md), model\n": "(model\n",
+    "([tutorial](../tutorial_path_b/README.md), [guide](../guide_path_b.md), model\n":
+        "([tutorial](https://github.com/lingofun/tinychaucer/blob/main/docs/tutorial_path_b/README.md), model\n",
     "](../../tinychaucer.ipynb)": "](../tinychaucer.ipynb)",
 }
 for a, b in LINKS.items():
@@ -34,8 +35,8 @@ for a, b in LINKS.items():
 rebuild = re.search(r"3\. \*\*Rebuild these figures\*\*.*?(?=\n---\n)", text, re.S)
 text = text.replace(rebuild.group(0), (
     "3. **Rebuild these figures.** [`make_figures.py`](make_figures.py) recomputes every figure and number from the\n"
-    "   checkpoint, the training logs and the cleaned corpus. It expects the layout of the training repository\n"
-    "   (`dist/tinychaucer-15m/`, `results/`, `path_b/data/`); point its paths at this repo's files to run it here.\n"))
+    "   checkpoint, the training logs and the cleaned corpus. It runs in the layout of the training repository,\n"
+    "   [github.com/lingofun/tinychaucer](https://github.com/lingofun/tinychaucer) (`docs/tutorial/`).\n"))
 assert "```mermaid" not in text
 
 if OUT.exists():

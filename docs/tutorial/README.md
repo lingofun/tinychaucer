@@ -796,7 +796,7 @@ ollama run zwfiles/tinychaucer "Whan that Aprille with his shoures soote"
 
 TinyChaucer is a **base model**: it continues text; it does not chat or follow instructions. Turning a base model into
 an assistant takes further training stages (continued pretraining, supervised fine-tuning, preference tuning), all
-done in TinyChaucer's **Path B** ([guide](../guide_path_b.md), model
+done in TinyChaucer's **Path B** ([tutorial](../tutorial_path_b/README.md), [guide](../guide_path_b.md), model
 [zwfiles/tinychaucer-assistant-1.5b](https://huggingface.co/zwfiles/tinychaucer-assistant-1.5b)).
 
 ---

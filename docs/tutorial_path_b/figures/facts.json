@@ -1,0 +1,210 @@
+{
+ "run2": {
+  "base": {
+   "heldout_ppl": 43.05528699090196,
+   "me_markers": 0.09323381541044358,
+   "me_share": 0.879527208236862,
+   "modern_rate": 0.14925373134328357,
+   "mean_words": 92.40298507462687,
+   "stopped": 0.26865671641791045,
+   "prefers_me_over_modern": 0.04477611940298507,
+   "prefers_me_over_anachronistic": 0.582089552238806
+  },
+  "cpt": {
+   "heldout_ppl": 25.263499120537674,
+   "me_markers": 0.13611396498002296,
+   "me_share": 0.9601327562754278,
+   "modern_rate": 0.014925373134328358,
+   "mean_words": 89.8955223880597,
+   "stopped": 0.34328358208955223,
+   "prefers_me_over_modern": 0.26865671641791045,
+   "prefers_me_over_anachronistic": 0.8955223880597015
+  },
+  "sft": {
+   "heldout_ppl": 52.126408276789114,
+   "me_markers": 0.3627230954972845,
+   "me_share": 0.9280558365471338,
+   "modern_rate": 0.0,
+   "mean_words": 75.88059701492537,
+   "stopped": 1.0,
+   "prefers_me_over_modern": 1.0,
+   "prefers_me_over_anachronistic": 1.0
+  },
+  "dpo": {
+   "heldout_ppl": 58.965258693573716,
+   "me_markers": 0.42249059947568485,
+   "me_share": 0.9293100058980854,
+   "modern_rate": 0.0,
+   "mean_words": 76.22388059701493,
+   "stopped": 0.9701492537313433,
+   "prefers_me_over_modern": 1.0,
+   "prefers_me_over_anachronistic": 1.0
+  }
+ },
+ "reference": {
+  "me_markers": 0.40264524807852414,
+  "me_share": 0.8973490271755897,
+  "modern_rate": 0.0,
+  "mean_words": 72.53731343283582
+ },
+ "stage_answers": {
+  "question": "How can someone keep birds and crows off newly sown grain?",
+  "base": "What is the best way to prevent birds from eating your garden's vegetables?\n桤casservice\nWhat are some effective ways to deter birds from your backyard bird feeder?\n桤casservice\nWhat are some effective ways to deter birds from your backyard bird feeder?\n桤casservice\nWhat are some effective ways to deter birds from your backyard bird feeder?\n桤casservice\nWhat are some effective ways to deter birds from your backyard bird feeder?\n桤casservice\nWhat are some effective ways to deter birds from your backyard bird feeder?\n桤casservice\nWhat are some effective ways to deter birds from your backyard bird feeder?\n桤casservice\nWhat are some effective ways to deter birds from your backyard bird feeder?\n桤casservice\nWhat are some effective ways to deter",
+  "cpt": "What is the best way to make a new book, or a new letter?",
+  "sft": "Whan the seed is y-sown, make thyne herde to sette up thicke brenes upon the erthe with drye straw or stubbes of otes. Thanne shul ye cast water ther-on with an hyd, that the fyer may smyte awey the greceles and the crowes. Whan the corn is softe and wexeth clene, leye it faste abouten with stafes of hevy stone, for no bird ne corwes mowe flye over it.",
+  "dpo": "Whan the seed is y-sown, sette thyne owene fowles upon the grounde with swynes or houndes that han stronge brawnes. Thanne shal no bird fly ther-to ne caste his eyr, for they knowen wel the grece wher-as it is y-caste. Eek smyte the erthe with stafes of hevy stone, so that noon may lepe thurgh the drynkes to take hire mete."
+ },
+ "lora": {
+  "trainable": 18464768,
+  "total": 1562179072,
+  "base": 1543714304,
+  "share": 0.011819879251333359
+ },
+ "memory_gb": {
+  "full_ft": 24.7,
+  "bf16_weights": 3.1,
+  "qlora_weights": 1.14,
+  "qlora_adapter_opt": 0.3
+ },
+ "chat_example": {
+  "prompt_tokens": 55,
+  "answer_tokens": 94,
+  "prompt": "<|im_start|>system\nThou art a wise clerk of fourteenth-century Engelond. Answere alle questiouns in trewe Middel Englissh prose.<|im_end|>\n<|im_start|>user\nHow can I cure scab or mange in my sheep?<|im_end|>\n<|im_start|>assistant\n",
+  "completion": "Take pych and tarre, and menge hem wel with unslaked talgh of motoun, and anoynte therwith the bare place of the sheep whan the wulle is pulled awey. Kepe hem eek out of wet pastures and reyn, for reyn fedeth this evyl in the skyn. Thus shul thy sheep ben y-kepte fro the rot and fro the los of hire flees.<|im_end|>"
+ },
+ "think_tokens_in_qwen25_vocab": [],
+ "embedding_norms": {
+  "mean": 1.017,
+  "im_end": 0.414,
+  "endoftext": 1.151,
+  "share_below_im_end": 0.0028,
+  "tokens_within_0.02_of_im_end": 2734
+ },
+ "thinking_grid": [
+  {
+   "question": "A pilgrym walketh twelve myle eche day. How many myles walketh he in seven dayes?",
+   "gold": "84",
+   "assistant": {
+    "ok": false,
+    "final": "no number given",
+    "tokens": 123,
+    "think_words": 0,
+    "seconds": 0.9
+   },
+   "qwen3_no_think": {
+    "ok": true,
+    "final": "84 miles",
+    "tokens": 69,
+    "think_words": 0,
+    "seconds": 0.6
+   },
+   "qwen3_think": {
+    "ok": true,
+    "final": "84",
+    "tokens": 700,
+    "think_words": 344,
+    "seconds": 4.3
+   }
+  },
+  {
+   "question": "I have three loves of breed and I yeve half of hem to a pore man. How many loves have I lefte?",
+   "gold": "1.5",
+   "assistant": {
+    "ok": false,
+    "final": "no number given",
+    "tokens": 159,
+    "think_words": 0,
+    "seconds": 0.9
+   },
+   "qwen3_no_think": {
+    "ok": false,
+    "final": "1",
+    "tokens": 245,
+    "think_words": 0,
+    "seconds": 1.6
+   },
+   "qwen3_think": {
+    "ok": false,
+    "final": "1",
+    "tokens": 1821,
+    "think_words": 1048,
+    "seconds": 11.6
+   }
+  },
+  {
+   "question": "If Estre falleth on the fourthe day of Aprille, on what day falleth the Sonday next after?",
+   "gold": "11 April",
+   "assistant": {
+    "ok": false,
+    "final": "no number given",
+    "tokens": 133,
+    "think_words": 0,
+    "seconds": 0.8
+   },
+   "qwen3_no_think": {
+    "ok": false,
+    "final": "fifth day of April",
+    "tokens": 452,
+    "think_words": 0,
+    "seconds": 2.8
+   },
+   "qwen3_think": {
+    "ok": false,
+    "final": "Monday",
+    "tokens": 3159,
+    "think_words": 2174,
+    "seconds": 20.9
+   }
+  },
+  {
+   "question": "I have 3 loaves of bread and give half of them to a poor man. How many loaves do I have left?",
+   "gold": "1.5",
+   "assistant": {
+    "ok": false,
+    "final": "no number given",
+    "tokens": 111,
+    "think_words": 0,
+    "seconds": 0.7
+   },
+   "qwen3_no_think": {
+    "ok": true,
+    "final": "1.5 loaves left",
+    "tokens": 89,
+    "think_words": 0,
+    "seconds": 0.6
+   },
+   "qwen3_think": {
+    "ok": true,
+    "final": "\\dfrac{3}{2}",
+    "tokens": 1563,
+    "think_words": 858,
+    "seconds": 9.9
+   }
+  },
+  {
+   "question": "If 5 millers grind 5 bushels of wheat in 5 hours, how many hours do 100 millers need to grind 100 bushels?",
+   "gold": "5",
+   "assistant": {
+    "ok": false,
+    "final": "no number given",
+    "tokens": 129,
+    "think_words": 0,
+    "seconds": 0.8
+   },
+   "qwen3_no_think": {
+    "ok": false,
+    "final": "500",
+    "tokens": 273,
+    "think_words": 0,
+    "seconds": 1.8
+   },
+   "qwen3_think": {
+    "ok": true,
+    "final": "5",
+    "tokens": 3308,
+    "think_words": 1740,
+    "seconds": 22.2
+   }
+  }
+ ]
+}

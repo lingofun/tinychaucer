@@ -15,6 +15,9 @@ GQA) and a Warmup-Stable-Decay learning-rate schedule.
 **New to LLMs?** [`docs/tutorial/`](docs/tutorial/README.md) is a beginner's tutorial built on this model: tokenizer,
 embeddings, neurons, attention, RoPE, logits, loss, backpropagation, AdamW, learning-rate schedules, overfitting and
 sampling, with figures and animations measured on the published checkpoint, and why each choice beat the alternatives.
+[`docs/tutorial_path_b/`](docs/tutorial_path_b/README.md) does the same for Path B: base models, QLoRA, CPT, SFT,
+the `<|im_end|>` bug, DPO and its over-optimisation, and whether the assistant can think (it can't; a measured
+comparison with Qwen3-1.7B shows what thinking looks like).
 
 **Path B** ([`path_b/`](path_b/README.md), guide [`docs/guide_path_b.md`](docs/guide_path_b.md)): Qwen2.5-1.5B turned
 into a Middle English *assistant* with QLoRA continued pretraining, SFT and DPO on one Colab L4, exported to GGUF.

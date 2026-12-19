@@ -29,6 +29,11 @@ It is a teaching model for the standard adaptation pipeline, run on one Google C
 Its sibling, [zwfiles/tinychaucer-15m](https://huggingface.co/zwfiles/tinychaucer-15m), shows the other route:
 pretraining a tiny model from scratch.
 
+**New to LLMs?** The [beginner's tutorial](tutorial/README.md) walks through how this model was made (base models,
+QLoRA, continued pretraining, SFT, DPO, the `<|im_end|>` bug) with figures measured on the real run, why each choice
+was made, and whether the model can think (it can't; a side-by-side test with Qwen3-1.7B shows what thinking looks
+like).
+
 > **It makes things up.** The *style* is learned; the *facts* are not. Remedies, dates, saints' days and farming
 > advice in its answers are usually invented, and its spelling is a plausible blend, not any one manuscript's. Read it
 > as a period voice, not a source. Don't use its remedies.
@@ -139,6 +144,9 @@ training, typically drifts into modern English or Chinese and doesn't stop.
   Gemini, checked only against a word list).
 - Answers modern topics in period voice too, with confident nonsense (a smartphone is "the fader of al the newe
   taryt that men han y-schryven").
+- No thinking (reasoning) mode: Qwen2.5 has no `<think>` tokens, the training data has no worked steps, and Ollama
+  rejects `think: true`. It answers arithmetic and calendar questions in period prose without a number
+  ([tutorial, section 9](tutorial/README.md#9-does-tinychaucer-assistant-think)).
 - English only; the base model's other languages were not tested after tuning.
 
 License: Apache-2.0, as Qwen2.5-1.5B. The training texts are public domain.
