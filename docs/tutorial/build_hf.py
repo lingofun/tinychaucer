@@ -11,13 +11,17 @@ import re
 import shutil
 from pathlib import Path
 
+from PIL import Image
+
 HERE = Path(__file__).resolve().parent
 OUT = HERE.parents[1] / "dist" / "hf" / "tutorial"
 
 text = (HERE / "README.md").read_text(encoding="utf-8")
 blocks = re.findall(r"```mermaid\n.*?```", text, re.S)
 for i, block in enumerate(blocks, 1):
-    text = text.replace(block, f"![diagram {i}](figures/diagram_{i}.png)", 1)
+    # rendered at 2x for sharpness, so show at half the pixel width
+    width = Image.open(HERE / "figures" / f"diagram_{i}.png").width // 2
+    text = text.replace(block, f'<img src="figures/diagram_{i}.png" alt="diagram {i}" width="{width}">', 1)
 
 LINKS = {
     "([guide](../guide_path_b.md), model\n": "(model\n",
