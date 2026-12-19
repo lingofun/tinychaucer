@@ -26,11 +26,15 @@ packing, a Llama-style architecture, a Warmup-Stable-Decay schedule) at a scale 
 - **12.6M parameters**: Llama architecture (RoPE, RMSNorm, SwiGLU, grouped-query attention with 6 query
   and 2 key/value heads), 6 layers, hidden size 384, context 512, tied input/output embeddings. ("15M" is the guide's
   name; the model is 12.6M.)
-- **8,192-token byte-level BPE** trained on the corpus itself, so `þ`, `ȝ` and spellings such as *knyght* and
-  *thurgh* get their own tokens.
+- **8,192-token byte-level BPE** trained on the corpus itself, so `þ` and spellings such as *knyght* and *thurgh*
+  get their own tokens (the rarer `ȝ` is stored as its two UTF-8 bytes).
 - **2.35M tokens** from 11 public-domain Project Gutenberg volumes, about 7.9M characters after cleaning.
 - **Validation loss 3.839 (perplexity 46.5)** on a held-out 5% of blocks. The final 15% of steps (LR
   decay) alone took the validation loss from 4.04 to 3.84.
+
+**New to LLMs?** The [beginner's tutorial](tutorial/README.md) walks through how this model was trained, from the
+tokenizer to backpropagation, with figures and animations measured on this checkpoint, and explains why each choice
+was made over the alternatives.
 
 It is a **base model**, not a chat model. Give it the start of a line, a speech or a recipe and it continues in
 Middle English. It knows no facts and can't follow instructions.

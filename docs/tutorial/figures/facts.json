@@ -1,0 +1,376 @@
+{
+ "token_samples": [
+  {
+   "label": "Middle English (Chaucer)",
+   "text": "Whan that Aprille with his shoures soote",
+   "tokens": [
+    "Whan",
+    " that",
+    " A",
+    "pr",
+    "ille",
+    " with",
+    " his",
+    " sh",
+    "oures",
+    " so",
+    "ote"
+   ]
+  },
+  {
+   "label": "Modern English",
+   "text": "When April with its sweet showers",
+   "tokens": [
+    "When",
+    " A",
+    "pr",
+    "il",
+    " with",
+    " its",
+    " sweet",
+    " show",
+    "ers"
+   ]
+  },
+  {
+   "label": "Recipe (Forme of Cury)",
+   "text": "Take pork and seeþ it wel",
+   "tokens": [
+    "Take",
+    " por",
+    "k",
+    " and",
+    " seeþ",
+    " it",
+    " wel"
+   ]
+  },
+  {
+   "label": "Rare letter ȝ (yogh)",
+   "text": "Þe kny3t ȝede to þe castel",
+   "tokens": [
+    "Þe",
+    " kny",
+    "3",
+    "t",
+    " ",
+    "<C8>",
+    "<9D>",
+    "ede",
+    " to",
+    " þe",
+    " castel"
+   ]
+  }
+ ],
+ "corpus_chars": 7936476,
+ "corpus_tokens": 2349009,
+ "chars_per_token": 3.38,
+ "paragraphs": 20306,
+ "padding_waste_if_one_paragraph_per_block": 0.797,
+ "median_paragraph_tokens": 63,
+ "embedding_neighbours": {
+  "seyde": [
+   [
+    "sayde",
+    0.64
+   ],
+   [
+    "seide",
+    0.61
+   ],
+   [
+    "cryde",
+    0.6
+   ],
+   [
+    "spak",
+    0.59
+   ],
+   [
+    "seyden",
+    0.59
+   ],
+   [
+    "answerde",
+    0.57
+   ]
+  ],
+  "salt": [
+   [
+    "safroun",
+    0.71
+   ],
+   [
+    "sugur",
+    0.66
+   ],
+   [
+    "ayrenn",
+    0.65
+   ],
+   [
+    "boile",
+    0.62
+   ],
+   [
+    "seeþ",
+    0.61
+   ],
+   [
+    "blode",
+    0.6
+   ]
+  ],
+  "fader": [
+   [
+    "Sone",
+    0.62
+   ],
+   [
+    "suster",
+    0.49
+   ],
+   [
+    "maister",
+    0.48
+   ],
+   [
+    "moder",
+    0.47
+   ],
+   [
+    "doghter",
+    0.46
+   ],
+   [
+    "Moder",
+    0.45
+   ]
+  ],
+  "knyght": [
+   [
+    "Jewes",
+    0.62
+   ],
+   [
+    "kyng",
+    0.62
+   ],
+   [
+    "alom",
+    0.61
+   ],
+   [
+    "Mede",
+    0.61
+   ],
+   [
+    "gether",
+    0.61
+   ],
+   [
+    "orugh",
+    0.6
+   ]
+  ],
+  "love": [
+   [
+    "grace",
+    0.34
+   ],
+   [
+    "hate",
+    0.34
+   ],
+   [
+    "drede",
+    0.32
+   ],
+   [
+    "lust",
+    0.32
+   ],
+   [
+    "cause",
+    0.31
+   ],
+   [
+    "court",
+    0.29
+   ]
+  ]
+ },
+ "attention": {
+  "prev_head": [
+   4,
+   5
+  ],
+  "prev_score": 0.54,
+  "first_head": [
+   3,
+   0
+  ],
+  "first_score": 0.45
+ },
+ "next_token_prompt": "And whan the knyght cam unto the",
+ "logit_range": [
+  -8.27,
+  8.1
+ ],
+ "next_token_top10": [
+  [
+   " kyng",
+   8.1,
+   0.1589
+  ],
+  [
+   " frere",
+   6.89,
+   0.0474
+  ],
+  [
+   " Jewes",
+   6.29,
+   0.0261
+  ],
+  [
+   " knight",
+   5.97,
+   0.0189
+  ],
+  [
+   " peple",
+   5.66,
+   0.0139
+  ],
+  [
+   " knyght",
+   5.61,
+   0.0132
+  ],
+  [
+   " preest",
+   5.58,
+   0.0128
+  ],
+  [
+   " devel",
+   5.49,
+   0.0117
+  ],
+  [
+   " tree",
+   5.46,
+   0.0114
+  ],
+  [
+   " gate",
+   5.26,
+   0.0094
+  ]
+ ],
+ "neuron": {
+  "layer": 4,
+  "index": 609,
+  "top_contexts": [
+   {
+    "activation": 13.8,
+    "left": " of his heed?’ / ‘Gamelyn,’",
+    "token": " seyde",
+    "right": " Adam · ‘it"
+   },
+   {
+    "activation": 13.49,
+    "left": " / 'Shame, Shame,'",
+    "token": " seyde",
+    "right": " Ielousy, / "
+   },
+   {
+    "activation": 13.2,
+    "left": " the rede wyn, / ‘Adam,’",
+    "token": " seyde",
+    "right": " Gamelyn · ‘what"
+   },
+   {
+    "activation": 13.19,
+    "left": ".’ / ‘By seint Iame!’",
+    "token": " seyde",
+    "right": " his yonge men ·"
+   },
+   {
+    "activation": 12.47,
+    "left": "Which purpos was plesant to god,’",
+    "token": " seyde",
+    "right": " he, / ‘"
+   },
+   {
+    "activation": 12.4,
+    "left": " for the beste. / For Iohn,’",
+    "token": " seyde",
+    "right": " he, ‘als"
+   },
+   {
+    "activation": 12.38,
+    "left": " til and fra.’ /  / Aleyn",
+    "token": " answerde",
+    "right": ", ‘Io"
+   },
+   {
+    "activation": 12.18,
+    "left": "weth my sermon.\" / And thus",
+    "token": " seyde",
+    "right": " Reson. /  / "
+   },
+   {
+    "activation": 11.64,
+    "left": " · to answere me bet.’ / Thanne",
+    "token": " seyde",
+    "right": " the child · yonge"
+   },
+   {
+    "activation": 11.54,
+    "left": " you in / your journey. And so",
+    "token": " departed",
+    "right": " Sir Palomides from them"
+   },
+   {
+    "activation": 11.35,
+    "left": " /  / ‘It shal be doon,’",
+    "token": " quod",
+    "right": " Simkin, ‘"
+   },
+   {
+    "activation": 11.04,
+    "left": "!’ /  / ‘Lo! brother,’",
+    "token": " quod",
+    "right": " the feend, ‘"
+   }
+  ],
+  "median_activation": 0.003,
+  "share_of_tokens_above_1": 0.01
+ },
+ "params": {
+  "total": 12587904,
+  "embedding_tied": 3145728,
+  "attention": 2359296,
+  "mlp": 7077888,
+  "norms": 4992
+ },
+ "val_loss_at_decay_start": 4.043,
+ "val_loss_final": 3.839,
+ "val_ppl_final": 46.5,
+ "random_guess_loss": 9.011,
+ "train_seconds": 87.3,
+ "tokens_seen": 11141120,
+ "e10": {
+  "best_val": 3.812,
+  "best_step": 1900,
+  "best_epoch": 7,
+  "final_val": 3.909,
+  "final_train": 2.315
+ },
+ "grad_norm_logged_max": 0.86,
+ "generation_gif_text": "Whan that Aprille with his shoures soote\nUp-on the distres, that in the see was he.\nSomtyme a stark strook was this h",
+ "generation_seed": 3
+}

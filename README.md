@@ -12,6 +12,10 @@ GQA) and a Warmup-Stable-Decay learning-rate schedule.
 
 ![loss curve](results/loss_curve.png)
 
+**New to LLMs?** [`docs/tutorial/`](docs/tutorial/README.md) is a beginner's tutorial built on this model: tokenizer,
+embeddings, neurons, attention, RoPE, logits, loss, backpropagation, AdamW, learning-rate schedules, overfitting and
+sampling, with figures and animations measured on the published checkpoint, and why each choice beat the alternatives.
+
 **Path B** ([`path_b/`](path_b/README.md), guide [`docs/guide_path_b.md`](docs/guide_path_b.md)): Qwen2.5-1.5B turned
 into a Middle English *assistant* with QLoRA continued pretraining, SFT and DPO on one Colab L4, exported to GGUF.
 [zwfiles/tinychaucer-assistant-1.5b](https://huggingface.co/zwfiles/tinychaucer-assistant-1.5b),
@@ -81,3 +85,5 @@ hf upload zwfiles/tinychaucer-15m <folder with the checkpoint, GGUFs, card, note
 ```
 
 The texts are public domain (Project Gutenberg); the code and model are Apache-2.0.
+
+
